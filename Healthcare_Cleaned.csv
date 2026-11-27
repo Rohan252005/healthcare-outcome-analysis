@@ -1,0 +1,201 @@
+PatientID,Age,Gender,DiagnosisID,AdmissionDate,DischargeDate,OutcomeID,TreatmentCost,DiagnosisName,OutcomeName,LengthOf Stay,Risk Score,AdmissionMonth,AdmissionYear,StayCategory,TreatmentCostCategory
+1,68,M,2,2025-03-22,2025-04-04,1,4443,Diabetes,Recovered,13,High Risk,3,2025,Medium Stay,Medium Cost
+2,81,M,2,2025-03-31,2025-04-02,2,4265,Diabetes,Complicated,2,High Risk,3,2025,Short Stay,Low Cost
+3,58,M,6,2025-01-08,2025-03-13,1,4188,COPD,Recovered,64,Low Risk,1,2025,Long Stay,Low Cost
+4,44,F,3,2025-04-03,2025-04-05,1,9783,Heart Disease,Recovered,2,Low Risk,4,2025,Short Stay,High Cost
+5,72,F,9,2025-06-03,2025-06-04,1,5005,Kidney Disease,Recovered,1,High Risk,6,2025,Short Stay,Medium Cost
+6,37,F,4,2025-03-31,2025-04-05,1,5281,Asthma,Recovered,5,Low Risk,3,2025,Short Stay,Medium Cost
+7,50,F,1,2025-06-11,2025-07-05,2,2984,Hypertension,Complicated,24,High Risk,6,2025,Medium Stay,Low Cost
+8,68,M,4,2025-04-25,2025-06-19,1,9136,Asthma,Recovered,55,High Risk,4,2025,Long Stay,High Cost
+9,87,F,1,2025-04-15,2025-04-17,2,9790,Hypertension,Complicated,2,High Risk,4,2025,Short Stay,High Cost
+10,48,M,5,2025-05-15,2025-05-19,2,3639,Stroke,Complicated,4,High Risk,5,2025,Short Stay,Low Cost
+11,52,M,4,2025-02-27,2025-04-18,3,2827,Asthma,Deceased,50,High Risk,2,2025,Long Stay,Low Cost
+12,40,F,8,2025-04-24,2025-05-18,2,4730,Arthritis,Complicated,24,High Risk,4,2025,Medium Stay,Medium Cost
+13,40,F,8,2025-03-16,2025-06-07,3,5531,Arthritis,Deceased,83,High Risk,3,2025,Long Stay,Medium Cost
+14,53,F,7,2025-06-06,2025-06-10,2,9147,Cancer,Complicated,4,High Risk,6,2025,Short Stay,High Cost
+15,82,F,3,2025-04-30,2025-05-03,2,6451,Heart Disease,Complicated,3,High Risk,4,2025,Short Stay,Medium Cost
+16,65,F,1,2025-06-13,2025-06-15,2,9151,Hypertension,Complicated,2,High Risk,6,2025,Short Stay,High Cost
+17,69,F,1,2025-01-21,2025-05-22,3,7443,Hypertension,Deceased,121,High Risk,1,2025,Long Stay,Medium Cost
+18,53,F,3,2025-06-13,2025-06-22,3,9300,Heart Disease,Deceased,9,High Risk,6,2025,Medium Stay,High Cost
+19,32,F,6,2025-05-18,2025-05-20,1,4935,COPD,Recovered,2,Low Risk,5,2025,Short Stay,Medium Cost
+20,51,M,7,2025-04-11,2025-07-09,3,5876,Cancer,Deceased,89,High Risk,4,2025,Long Stay,Medium Cost
+21,82,F,6,2025-06-01,2025-06-11,3,7959,COPD,Deceased,10,High Risk,6,2025,Medium Stay,Medium Cost
+22,31,F,6,2025-06-26,2025-07-03,3,2126,COPD,Deceased,7,High Risk,6,2025,Short Stay,Low Cost
+23,53,M,6,2025-04-09,2025-06-23,3,5177,COPD,Deceased,75,High Risk,4,2025,Long Stay,Medium Cost
+24,73,F,3,2025-02-05,2025-04-02,1,5056,Heart Disease,Recovered,56,High Risk,2,2025,Long Stay,Medium Cost
+25,59,M,6,2025-04-06,2025-06-03,3,2603,COPD,Deceased,58,High Risk,4,2025,Long Stay,Low Cost
+26,67,M,8,2025-06-01,2025-06-02,2,9966,Arthritis,Complicated,1,High Risk,6,2025,Short Stay,High Cost
+27,31,F,2,2025-05-31,2025-06-01,2,5449,Diabetes,Complicated,1,High Risk,5,2025,Short Stay,Medium Cost
+28,89,M,5,2025-02-06,2025-04-29,3,8024,Stroke,Deceased,82,High Risk,2,2025,Long Stay,High Cost
+29,50,M,1,2025-01-12,2025-01-14,3,7109,Hypertension,Deceased,2,High Risk,1,2025,Short Stay,Medium Cost
+30,62,M,1,2025-04-23,2025-04-27,2,6146,Hypertension,Complicated,4,High Risk,4,2025,Short Stay,Medium Cost
+31,41,M,5,2025-01-13,2025-07-01,2,9196,Stroke,Complicated,169,High Risk,1,2025,Long Stay,High Cost
+32,87,F,3,2025-01-23,2025-01-27,1,5533,Heart Disease,Recovered,4,High Risk,1,2025,Short Stay,Medium Cost
+33,51,M,4,2025-04-09,2025-05-02,2,5367,Asthma,Complicated,23,High Risk,4,2025,Medium Stay,Medium Cost
+34,73,F,3,2025-04-15,2025-04-24,2,5368,Heart Disease,Complicated,9,High Risk,4,2025,Medium Stay,Medium Cost
+35,54,M,1,2025-01-30,2025-02-12,3,5797,Hypertension,Deceased,13,High Risk,1,2025,Medium Stay,Medium Cost
+36,78,M,1,2025-01-17,2025-04-11,2,8922,Hypertension,Complicated,84,High Risk,1,2025,Long Stay,High Cost
+37,56,M,5,2025-04-23,2025-05-03,1,7526,Stroke,Recovered,10,Low Risk,4,2025,Medium Stay,Medium Cost
+38,88,M,6,2025-03-03,2025-03-22,2,3792,COPD,Complicated,19,High Risk,3,2025,Medium Stay,Low Cost
+39,71,F,3,2025-03-25,2025-03-26,3,4861,Heart Disease,Deceased,1,High Risk,3,2025,Short Stay,Medium Cost
+40,57,F,9,2025-04-22,2025-06-12,3,7732,Kidney Disease,Deceased,51,High Risk,4,2025,Long Stay,Medium Cost
+41,89,M,5,2025-03-27,2025-06-20,2,5476,Stroke,Complicated,85,High Risk,3,2025,Long Stay,Medium Cost
+42,45,M,8,2025-05-21,2025-07-10,3,5417,Arthritis,Deceased,50,High Risk,5,2025,Long Stay,Medium Cost
+43,44,F,1,2025-01-19,2025-05-07,1,3645,Hypertension,Recovered,108,Low Risk,1,2025,Long Stay,Low Cost
+44,76,M,5,2025-06-26,2025-07-05,1,8563,Stroke,Recovered,9,High Risk,6,2025,Medium Stay,High Cost
+45,80,M,3,2025-04-10,2025-05-12,2,3205,Heart Disease,Complicated,32,High Risk,4,2025,Long Stay,Low Cost
+46,73,M,1,2025-05-20,2025-05-24,2,5030,Hypertension,Complicated,4,High Risk,5,2025,Short Stay,Medium Cost
+47,84,F,4,2025-05-27,2025-06-05,2,4872,Asthma,Complicated,9,High Risk,5,2025,Medium Stay,Medium Cost
+48,81,F,5,2025-03-17,2025-03-24,3,5072,Stroke,Deceased,7,High Risk,3,2025,Short Stay,Medium Cost
+49,86,F,7,2025-01-09,2025-05-22,1,3854,Cancer,Recovered,133,High Risk,1,2025,Long Stay,Low Cost
+50,32,M,1,2025-01-28,2025-03-07,1,6021,Hypertension,Recovered,38,Low Risk,1,2025,Long Stay,Medium Cost
+51,66,M,3,2025-05-08,2025-06-03,3,6662,Heart Disease,Deceased,26,High Risk,5,2025,Medium Stay,Medium Cost
+52,80,F,2,2025-02-21,2025-05-01,1,8514,Diabetes,Recovered,69,High Risk,2,2025,Long Stay,High Cost
+53,36,F,9,2025-03-24,2025-03-28,2,7031,Kidney Disease,Complicated,4,High Risk,3,2025,Short Stay,Medium Cost
+54,50,F,10,2025-04-21,2025-06-09,2,8030,Liver Disease,Complicated,49,High Risk,4,2025,Long Stay,High Cost
+55,38,F,6,2025-05-24,2025-06-01,2,4708,COPD,Complicated,8,High Risk,5,2025,Medium Stay,Medium Cost
+56,68,M,10,2025-04-27,2025-05-31,1,5502,Liver Disease,Recovered,34,High Risk,4,2025,Long Stay,Medium Cost
+57,47,F,3,2025-03-10,2025-03-16,2,9112,Heart Disease,Complicated,6,High Risk,3,2025,Short Stay,High Cost
+58,33,M,8,2025-04-09,2025-04-19,3,3332,Arthritis,Deceased,10,High Risk,4,2025,Medium Stay,Low Cost
+59,54,F,8,2025-05-20,2025-07-07,3,9304,Arthritis,Deceased,48,High Risk,5,2025,Long Stay,High Cost
+60,89,M,2,2025-01-25,2025-04-22,1,2201,Diabetes,Recovered,87,High Risk,1,2025,Long Stay,Low Cost
+61,43,F,6,2025-06-29,2025-07-04,3,5507,COPD,Deceased,5,High Risk,6,2025,Short Stay,Medium Cost
+62,79,F,7,2025-05-03,2025-05-04,3,8456,Cancer,Deceased,1,High Risk,5,2025,Short Stay,High Cost
+63,87,F,2,2025-02-22,2025-02-28,1,6212,Diabetes,Recovered,6,High Risk,2,2025,Short Stay,Medium Cost
+64,38,F,10,2025-05-31,2025-06-03,2,9833,Liver Disease,Complicated,3,High Risk,5,2025,Short Stay,High Cost
+65,55,M,2,2025-05-24,2025-05-31,2,7032,Diabetes,Complicated,7,High Risk,5,2025,Short Stay,Medium Cost
+66,82,F,10,2025-02-26,2025-03-04,2,9970,Liver Disease,Complicated,6,High Risk,2,2025,Short Stay,High Cost
+67,31,M,1,2025-02-08,2025-03-29,1,2574,Hypertension,Recovered,49,Low Risk,2,2025,Long Stay,Low Cost
+68,49,M,8,2025-04-19,2025-04-24,3,8387,Arthritis,Deceased,5,High Risk,4,2025,Short Stay,High Cost
+69,57,M,1,2025-06-30,2025-07-07,2,2536,Hypertension,Complicated,7,High Risk,6,2025,Short Stay,Low Cost
+70,76,M,9,2025-02-11,2025-03-02,2,3625,Kidney Disease,Complicated,19,High Risk,2,2025,Medium Stay,Low Cost
+71,89,F,6,2025-06-16,2025-06-24,1,4122,COPD,Recovered,8,High Risk,6,2025,Medium Stay,Low Cost
+72,36,M,7,2025-05-22,2025-05-25,2,9973,Cancer,Complicated,3,High Risk,5,2025,Short Stay,High Cost
+73,73,M,10,2025-05-02,2025-05-06,1,2385,Liver Disease,Recovered,4,High Risk,5,2025,Short Stay,Low Cost
+74,37,M,7,2025-05-13,2025-05-19,3,5281,Cancer,Deceased,6,High Risk,5,2025,Short Stay,Medium Cost
+75,76,F,10,2025-06-12,2025-06-14,1,2474,Liver Disease,Recovered,2,High Risk,6,2025,Short Stay,Low Cost
+76,64,F,3,2025-03-16,2025-03-31,1,2417,Heart Disease,Recovered,15,Low Risk,3,2025,Medium Stay,Low Cost
+77,43,F,2,2025-05-26,2025-05-28,1,8490,Diabetes,Recovered,2,Low Risk,5,2025,Short Stay,High Cost
+78,46,F,9,2025-03-17,2025-03-24,1,5600,Kidney Disease,Recovered,7,Low Risk,3,2025,Short Stay,Medium Cost
+79,65,M,8,2025-01-09,2025-05-21,3,8783,Arthritis,Deceased,132,High Risk,1,2025,Long Stay,High Cost
+80,79,M,10,2025-03-15,2025-05-27,3,7034,Liver Disease,Deceased,73,High Risk,3,2025,Long Stay,Medium Cost
+81,69,F,7,2025-05-25,2025-06-03,2,2954,Cancer,Complicated,9,High Risk,5,2025,Medium Stay,Low Cost
+82,33,M,9,2025-01-07,2025-03-24,3,6971,Kidney Disease,Deceased,76,High Risk,1,2025,Long Stay,Medium Cost
+83,31,M,4,2025-06-23,2025-06-25,3,6858,Asthma,Deceased,2,High Risk,6,2025,Short Stay,Medium Cost
+84,35,M,4,2025-05-21,2025-05-27,2,7298,Asthma,Complicated,6,High Risk,5,2025,Short Stay,Medium Cost
+85,83,F,1,2025-06-17,2025-06-23,3,3205,Hypertension,Deceased,6,High Risk,6,2025,Short Stay,Low Cost
+86,71,F,8,2025-06-19,2025-06-29,1,6759,Arthritis,Recovered,10,High Risk,6,2025,Medium Stay,Medium Cost
+87,33,M,3,2025-05-17,2025-05-22,1,6120,Heart Disease,Recovered,5,Low Risk,5,2025,Short Stay,Medium Cost
+88,83,F,7,2025-06-27,2025-06-28,2,3990,Cancer,Complicated,1,High Risk,6,2025,Short Stay,Low Cost
+89,58,F,2,2025-01-27,2025-05-15,2,7299,Diabetes,Complicated,108,High Risk,1,2025,Long Stay,Medium Cost
+90,47,F,2,2025-05-02,2025-05-10,2,6805,Diabetes,Complicated,8,High Risk,5,2025,Medium Stay,Medium Cost
+91,55,F,7,2025-01-05,2025-05-04,1,5572,Cancer,Recovered,119,Low Risk,1,2025,Long Stay,Medium Cost
+92,73,F,6,2025-01-29,2025-04-30,3,7975,COPD,Deceased,91,High Risk,1,2025,Long Stay,High Cost
+93,63,M,3,2025-06-14,2025-06-23,1,7280,Heart Disease,Recovered,9,Low Risk,6,2025,Medium Stay,Medium Cost
+94,39,F,9,2025-06-15,2025-06-17,2,8320,Kidney Disease,Complicated,2,High Risk,6,2025,Short Stay,High Cost
+95,65,M,10,2025-03-24,2025-04-14,3,6380,Liver Disease,Deceased,21,High Risk,3,2025,Medium Stay,Medium Cost
+96,43,M,6,2025-05-16,2025-05-23,3,6158,COPD,Deceased,7,High Risk,5,2025,Short Stay,Medium Cost
+97,60,F,10,2025-04-19,2025-06-02,1,7098,Liver Disease,Recovered,44,Low Risk,4,2025,Long Stay,Medium Cost
+98,77,M,10,2025-03-06,2025-03-08,2,6757,Liver Disease,Complicated,2,High Risk,3,2025,Short Stay,Medium Cost
+99,44,M,6,2025-03-27,2025-05-21,1,4713,COPD,Recovered,55,Low Risk,3,2025,Long Stay,Medium Cost
+100,37,M,1,2025-05-25,2025-06-03,3,4203,Hypertension,Deceased,9,High Risk,5,2025,Medium Stay,Low Cost
+101,43,F,4,2025-03-12,2025-05-21,1,7588,Asthma,Recovered,70,Low Risk,3,2025,Long Stay,Medium Cost
+102,52,F,10,2025-02-14,2025-02-19,1,5120,Liver Disease,Recovered,5,Low Risk,2,2025,Short Stay,Medium Cost
+103,89,M,6,2025-05-12,2025-05-22,2,2966,COPD,Complicated,10,High Risk,5,2025,Medium Stay,Low Cost
+104,86,F,6,2025-02-05,2025-06-13,2,6944,COPD,Complicated,128,High Risk,2,2025,Long Stay,Medium Cost
+105,69,F,5,2025-03-11,2025-04-12,3,7203,Stroke,Deceased,32,High Risk,3,2025,Long Stay,Medium Cost
+106,50,F,1,2025-06-08,2025-06-18,1,5432,Hypertension,Recovered,10,Low Risk,6,2025,Medium Stay,Medium Cost
+107,45,F,8,2025-01-19,2025-07-06,1,2688,Arthritis,Recovered,168,Low Risk,1,2025,Long Stay,Low Cost
+108,74,M,5,2025-04-18,2025-04-24,1,6243,Stroke,Recovered,6,High Risk,4,2025,Short Stay,Medium Cost
+109,47,M,5,2025-06-16,2025-06-26,3,5701,Stroke,Deceased,10,High Risk,6,2025,Medium Stay,Medium Cost
+110,76,F,7,2025-04-01,2025-04-05,3,2341,Cancer,Deceased,4,High Risk,4,2025,Short Stay,Low Cost
+111,82,F,4,2025-03-31,2025-06-05,2,8619,Asthma,Complicated,66,High Risk,3,2025,Long Stay,High Cost
+112,53,M,6,2025-01-19,2025-01-30,2,7182,COPD,Complicated,11,High Risk,1,2025,Medium Stay,Medium Cost
+113,55,M,4,2025-02-08,2025-02-10,2,3724,Asthma,Complicated,2,High Risk,2,2025,Short Stay,Low Cost
+114,54,F,3,2025-05-06,2025-05-07,1,7479,Heart Disease,Recovered,1,Low Risk,5,2025,Short Stay,Medium Cost
+115,89,M,7,2025-06-22,2025-06-28,1,8704,Cancer,Recovered,6,High Risk,6,2025,Short Stay,High Cost
+116,89,F,8,2025-05-21,2025-05-25,2,6422,Arthritis,Complicated,4,High Risk,5,2025,Short Stay,Medium Cost
+117,89,F,4,2025-05-06,2025-05-11,1,3792,Asthma,Recovered,5,High Risk,5,2025,Short Stay,Low Cost
+118,74,M,2,2025-02-27,2025-06-07,2,3759,Diabetes,Complicated,100,High Risk,2,2025,Long Stay,Low Cost
+119,70,M,10,2025-05-28,2025-05-30,3,5212,Liver Disease,Deceased,2,High Risk,5,2025,Short Stay,Medium Cost
+120,58,F,3,2025-03-02,2025-03-06,2,2989,Heart Disease,Complicated,4,High Risk,3,2025,Short Stay,Low Cost
+121,44,F,1,2025-05-07,2025-05-22,3,4262,Hypertension,Deceased,15,High Risk,5,2025,Medium Stay,Low Cost
+122,74,M,8,2025-04-15,2025-04-17,1,4482,Arthritis,Recovered,2,High Risk,4,2025,Short Stay,Medium Cost
+123,30,F,3,2025-06-16,2025-06-23,2,2951,Heart Disease,Complicated,7,High Risk,6,2025,Short Stay,Low Cost
+124,54,M,10,2025-01-01,2025-02-24,1,2722,Liver Disease,Recovered,54,Low Risk,1,2025,Long Stay,Low Cost
+125,36,F,7,2025-05-11,2025-05-16,3,5389,Cancer,Deceased,5,High Risk,5,2025,Short Stay,Medium Cost
+126,38,M,10,2025-04-02,2025-07-05,3,4079,Liver Disease,Deceased,94,High Risk,4,2025,Long Stay,Low Cost
+127,53,M,5,2025-04-23,2025-05-01,3,4717,Stroke,Deceased,8,High Risk,4,2025,Medium Stay,Medium Cost
+128,30,M,10,2025-06-02,2025-06-08,1,4332,Liver Disease,Recovered,6,Low Risk,6,2025,Short Stay,Low Cost
+129,73,F,5,2025-02-25,2025-06-13,1,5376,Stroke,Recovered,108,High Risk,2,2025,Long Stay,Medium Cost
+130,37,F,7,2025-06-10,2025-06-13,1,6524,Cancer,Recovered,3,Low Risk,6,2025,Short Stay,Medium Cost
+131,53,M,9,2025-06-15,2025-06-21,1,3500,Kidney Disease,Recovered,6,Low Risk,6,2025,Short Stay,Low Cost
+132,40,F,5,2025-04-27,2025-05-03,3,2285,Stroke,Deceased,6,High Risk,4,2025,Short Stay,Low Cost
+133,80,M,1,2025-05-14,2025-05-18,3,9311,Hypertension,Deceased,4,High Risk,5,2025,Short Stay,High Cost
+134,46,M,10,2025-02-27,2025-03-06,2,5495,Liver Disease,Complicated,7,High Risk,2,2025,Short Stay,Medium Cost
+135,37,F,10,2025-02-13,2025-04-13,2,9186,Liver Disease,Complicated,59,High Risk,2,2025,Long Stay,High Cost
+136,64,F,1,2025-06-22,2025-06-27,1,4065,Hypertension,Recovered,5,Low Risk,6,2025,Short Stay,Low Cost
+137,64,M,2,2025-06-09,2025-06-11,3,2768,Diabetes,Deceased,2,High Risk,6,2025,Short Stay,Low Cost
+138,62,F,6,2025-06-22,2025-07-02,3,8733,COPD,Deceased,10,High Risk,6,2025,Medium Stay,High Cost
+139,88,F,9,2025-03-02,2025-03-11,3,7490,Kidney Disease,Deceased,9,High Risk,3,2025,Medium Stay,Medium Cost
+140,34,M,8,2025-02-16,2025-03-31,2,9342,Arthritis,Complicated,43,High Risk,2,2025,Long Stay,High Cost
+141,71,M,5,2025-05-29,2025-06-01,2,5057,Stroke,Complicated,3,High Risk,5,2025,Short Stay,Medium Cost
+142,68,F,1,2025-03-21,2025-03-30,3,6289,Hypertension,Deceased,9,High Risk,3,2025,Medium Stay,Medium Cost
+143,87,M,7,2025-04-28,2025-05-02,3,8645,Cancer,Deceased,4,High Risk,4,2025,Short Stay,High Cost
+144,70,M,5,2025-06-13,2025-06-16,3,7083,Stroke,Deceased,3,High Risk,6,2025,Short Stay,Medium Cost
+145,57,F,6,2025-05-27,2025-06-04,2,7232,COPD,Complicated,8,High Risk,5,2025,Medium Stay,Medium Cost
+146,36,M,7,2025-01-20,2025-04-18,3,4161,Cancer,Deceased,88,High Risk,1,2025,Long Stay,Low Cost
+147,38,M,3,2025-05-26,2025-07-08,3,5293,Heart Disease,Deceased,43,High Risk,5,2025,Long Stay,Medium Cost
+148,37,F,10,2025-02-16,2025-02-25,1,7797,Liver Disease,Recovered,9,Low Risk,2,2025,Medium Stay,Medium Cost
+149,41,F,3,2025-02-18,2025-05-16,1,2946,Heart Disease,Recovered,87,Low Risk,2,2025,Long Stay,Low Cost
+150,63,M,5,2025-01-14,2025-03-06,2,6926,Stroke,Complicated,51,High Risk,1,2025,Long Stay,Medium Cost
+151,62,M,6,2025-05-23,2025-05-30,3,9811,COPD,Deceased,7,High Risk,5,2025,Short Stay,High Cost
+152,77,F,9,2025-06-08,2025-06-13,3,8016,Kidney Disease,Deceased,5,High Risk,6,2025,Short Stay,High Cost
+153,84,F,5,2025-01-01,2025-03-28,1,5335,Stroke,Recovered,86,High Risk,1,2025,Long Stay,Medium Cost
+154,52,F,1,2025-04-27,2025-05-19,2,9068,Hypertension,Complicated,22,High Risk,4,2025,Medium Stay,High Cost
+155,53,F,4,2025-02-23,2025-04-28,1,6150,Asthma,Recovered,64,Low Risk,2,2025,Long Stay,Medium Cost
+156,66,M,5,2025-04-28,2025-06-12,1,9810,Stroke,Recovered,45,High Risk,4,2025,Long Stay,High Cost
+157,64,F,10,2025-01-03,2025-01-23,1,6895,Liver Disease,Recovered,20,Low Risk,1,2025,Medium Stay,Medium Cost
+158,73,F,10,2025-05-24,2025-06-02,1,6873,Liver Disease,Recovered,9,High Risk,5,2025,Medium Stay,Medium Cost
+159,69,M,5,2025-01-12,2025-05-04,3,3481,Stroke,Deceased,112,High Risk,1,2025,Long Stay,Low Cost
+160,51,F,7,2025-03-15,2025-03-19,3,3901,Cancer,Deceased,4,High Risk,3,2025,Short Stay,Low Cost
+161,56,M,4,2025-01-16,2025-01-22,1,8305,Asthma,Recovered,6,Low Risk,1,2025,Short Stay,High Cost
+162,64,F,1,2025-04-12,2025-04-30,2,5451,Hypertension,Complicated,18,High Risk,4,2025,Medium Stay,Medium Cost
+163,30,F,5,2025-06-01,2025-06-09,2,6064,Stroke,Complicated,8,High Risk,6,2025,Medium Stay,Medium Cost
+164,64,F,7,2025-06-05,2025-06-06,2,8230,Cancer,Complicated,1,High Risk,6,2025,Short Stay,High Cost
+165,66,M,10,2025-04-27,2025-05-01,2,2054,Liver Disease,Complicated,4,High Risk,4,2025,Short Stay,Low Cost
+166,76,M,10,2025-01-08,2025-02-16,1,9643,Liver Disease,Recovered,39,High Risk,1,2025,Long Stay,High Cost
+167,43,F,6,2025-05-02,2025-05-04,3,3823,COPD,Deceased,2,High Risk,5,2025,Short Stay,Low Cost
+168,32,M,5,2025-04-02,2025-04-03,2,7297,Stroke,Complicated,1,High Risk,4,2025,Short Stay,Medium Cost
+169,30,M,4,2025-06-13,2025-06-19,1,5462,Asthma,Recovered,6,Low Risk,6,2025,Short Stay,Medium Cost
+170,34,M,2,2025-03-31,2025-04-07,2,9516,Diabetes,Complicated,7,High Risk,3,2025,Short Stay,High Cost
+171,55,M,4,2025-05-16,2025-05-21,2,5079,Asthma,Complicated,5,High Risk,5,2025,Short Stay,Medium Cost
+172,84,M,10,2025-03-01,2025-03-03,1,2832,Liver Disease,Recovered,2,High Risk,3,2025,Short Stay,Low Cost
+173,43,M,10,2025-06-27,2025-07-01,3,6408,Liver Disease,Deceased,4,High Risk,6,2025,Short Stay,Medium Cost
+174,68,F,3,2025-01-28,2025-05-15,3,4806,Heart Disease,Deceased,107,High Risk,1,2025,Long Stay,Medium Cost
+175,56,F,10,2025-04-11,2025-04-21,1,7954,Liver Disease,Recovered,10,Low Risk,4,2025,Medium Stay,Medium Cost
+176,38,M,1,2025-02-10,2025-02-16,3,8103,Hypertension,Deceased,6,High Risk,2,2025,Short Stay,High Cost
+177,44,F,8,2025-06-04,2025-06-08,1,8102,Arthritis,Recovered,4,Low Risk,6,2025,Short Stay,High Cost
+178,44,F,5,2025-05-25,2025-06-02,1,4490,Stroke,Recovered,8,Low Risk,5,2025,Medium Stay,Medium Cost
+179,55,F,4,2025-06-10,2025-06-17,1,7886,Asthma,Recovered,7,Low Risk,6,2025,Short Stay,Medium Cost
+180,71,F,8,2025-06-06,2025-06-14,3,2327,Arthritis,Deceased,8,High Risk,6,2025,Medium Stay,Low Cost
+181,89,M,7,2025-05-21,2025-05-27,1,9221,Cancer,Recovered,6,High Risk,5,2025,Short Stay,High Cost
+182,42,F,2,2025-02-15,2025-03-17,2,8904,Diabetes,Complicated,30,High Risk,2,2025,Medium Stay,High Cost
+183,80,F,1,2025-02-04,2025-04-28,3,5310,Hypertension,Deceased,83,High Risk,2,2025,Long Stay,Medium Cost
+184,61,M,4,2025-05-14,2025-06-04,3,5300,Asthma,Deceased,21,High Risk,5,2025,Medium Stay,Medium Cost
+185,68,M,8,2025-03-23,2025-04-30,3,8722,Arthritis,Deceased,38,High Risk,3,2025,Long Stay,High Cost
+186,78,F,2,2025-04-25,2025-04-30,3,9218,Diabetes,Deceased,5,High Risk,4,2025,Short Stay,High Cost
+187,81,F,3,2025-02-16,2025-02-19,2,9776,Heart Disease,Complicated,3,High Risk,2,2025,Short Stay,High Cost
+188,61,F,1,2025-06-02,2025-06-07,3,5675,Hypertension,Deceased,5,High Risk,6,2025,Short Stay,Medium Cost
+189,33,F,1,2025-01-10,2025-01-17,3,5054,Hypertension,Deceased,7,High Risk,1,2025,Short Stay,Medium Cost
+190,59,F,3,2025-02-25,2025-06-26,1,7383,Heart Disease,Recovered,121,Low Risk,2,2025,Long Stay,Medium Cost
+191,66,F,5,2025-01-30,2025-05-02,3,9585,Stroke,Deceased,92,High Risk,1,2025,Long Stay,High Cost
+192,52,M,3,2025-04-19,2025-04-22,2,9970,Heart Disease,Complicated,3,High Risk,4,2025,Short Stay,High Cost
+193,68,F,1,2025-01-05,2025-02-20,2,4143,Hypertension,Complicated,46,High Risk,1,2025,Long Stay,Low Cost
+194,74,F,1,2025-04-29,2025-06-27,2,7207,Hypertension,Complicated,59,High Risk,4,2025,Long Stay,Medium Cost
+195,44,M,8,2025-02-02,2025-04-20,2,9245,Arthritis,Complicated,77,High Risk,2,2025,Long Stay,High Cost
+196,72,M,10,2025-04-28,2025-05-02,3,3311,Liver Disease,Deceased,4,High Risk,4,2025,Short Stay,Low Cost
+197,58,M,2,2025-03-06,2025-07-08,3,5191,Diabetes,Deceased,124,High Risk,3,2025,Long Stay,Medium Cost
+198,65,M,3,2025-05-26,2025-06-04,2,8957,Heart Disease,Complicated,9,High Risk,5,2025,Medium Stay,High Cost
+199,42,F,2,2025-06-26,2025-07-05,2,4538,Diabetes,Complicated,9,High Risk,6,2025,Medium Stay,Medium Cost
+200,61,F,3,2025-01-11,2025-03-09,3,5983,Heart Disease,Deceased,57,High Risk,1,2025,Long Stay,Medium Cost
