@@ -151,7 +151,7 @@ with tab2:
             "DiagnosisName",
             "OutcomeName",
             "TreatmentCost",
-            "Length of Stay"
+            "LengthOf Stay"
         ]
 
         st.dataframe(
@@ -316,7 +316,7 @@ with tab2:
 
             stay_by_outcome = (
                 filtered_df.groupby("OutcomeName")[
-                    "Length of Stay"
+                    "LengthOf Stay"
                 ]
                 .mean()
                 .reset_index()
@@ -324,13 +324,13 @@ with tab2:
 
             stay_by_outcome.columns = [
                 "Outcome",
-                "Average Length of Stay"
+                "Average LengthOf Stay"
             ]
 
             fig5 = px.bar(
                 stay_by_outcome,
                 x="Outcome",
-                y="Average Length of Stay",
+                y="Average LengthOf Stay",
                 text_auto=".1f"
             )
 
