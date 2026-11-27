@@ -30,7 +30,7 @@ st.divider()
 # LOAD DATASET
 # =====================================
 
-df = pd.read_csv("../Data/Healthcare_Cleaned.csv")
+df = pd.read_csv("Healthcare_Cleaned.csv")
 
 # =====================================
 # CREATE FOUR TABS
@@ -151,7 +151,7 @@ with tab2:
             "DiagnosisName",
             "OutcomeName",
             "TreatmentCost",
-            "LengthOf Stay"
+            "Length of Stay"
         ]
 
         st.dataframe(
@@ -316,7 +316,7 @@ with tab2:
 
             stay_by_outcome = (
                 filtered_df.groupby("OutcomeName")[
-                    "LengthOf Stay"
+                    "Length of Stay"
                 ]
                 .mean()
                 .reset_index()
